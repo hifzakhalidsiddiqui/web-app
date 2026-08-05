@@ -14,23 +14,11 @@ try:
 except Exception:
     pass
 
-# Add parent and sub-directories to sys.path so we can import our agents
+# Add parent directory to sys.path so we can import our agents
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "web development agent"))
 
 from main import run_research_crew
-
-# Rename the folder import to handle the space in directory name
-import importlib.util
-agent_module_path = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)),
-    "web development agent",
-    "web_development_agent.py"
-)
-spec = importlib.util.spec_from_file_location("web_development_agent", agent_module_path)
-web_dev_module = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(web_dev_module)
-run_web_dev_crew = web_dev_module.run_web_dev_crew
+from web_development_agent.web_development_agent import run_web_dev_crew
 
 # ──────────────────────────────────────────────
 # Page Config
