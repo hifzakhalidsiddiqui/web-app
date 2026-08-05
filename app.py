@@ -7,6 +7,13 @@ from dotenv import load_dotenv
 # ── Load env and fix import paths ──
 load_dotenv()
 
+# Streamlit secrets integration
+try:
+    if "GEMINI_API_KEY" in st.secrets:
+        os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
+except Exception:
+    pass
+
 # Add parent and sub-directories to sys.path so we can import our agents
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "web development agent"))
@@ -165,6 +172,18 @@ if "is_processing" not in st.session_state:
 # ──────────────────────────────────────────────
 with st.sidebar:
     st.markdown("### 🤖 Agent Control Panel")
+    st.markdown('<div class="divider"></div>', unsafe_allow_html=True)
+
+    # API Key Input for Cloud deployment flexibility
+    user_api_key = st.text_input(
+        "🔑 Gemini API Key",
+        type="password",
+        value=os.getenv("GEMINI_API_KEY", ""),
+        help="Required for running AI agents if not set in Secrets"
+    )
+    if user_api_key:
+        os.environ["GEMINI_API_KEY"] = user_api_key
+
     st.markdown('<div class="divider"></div>', unsafe_allow_html=True)
 
     # Agent mode selector
