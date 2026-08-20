@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="100%" height="100%">
+  <defs>
+    <!-- Corporate Gradients -->
+    <linearGradient id="navyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192C" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+    
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0B192C" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Logo Emblem Background Shield -->
+  <g filter="url(#shadow)">
+    <!-- Outer Shield Shape -->
+    <path d="M 50 10 L 85 22 C 85 65, 75 92, 50 105 C 25 92, 15 65, 15 22 Z" fill="url(#navyGradient)" />
+    
+    <!-- Red Accent Wave Stripe -->
+    <path d="M 17 28 C 35 25, 65 35, 83 28 C 84 45, 78 78, 50 102 C 29 82, 18 55, 17 28 Z" fill="url(#redGradient)" opacity="0.9" />
+    
+    <!-- Inner Shield Inset -->
+    <path d="M 50 18 L 77 28 C 77 60, 69 82, 50 93 C 31 82, 23 60, 23 28 Z" fill="#0B192C" />
+    
+    <!-- Chemical Laboratory Flask & Atom Droplet Symbol -->
+    <!-- Flask Outline -->
+    <path d="M 45 40 L 45 48 L 36 68 C 34 72, 37 77, 42 77 L 58 77 C 63 77, 66 72, 64 68 L 55 48 L 55 40 Z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Flask Liquid Level -->
+    <path d="M 38 64 C 44 61, 56 67, 62 64 L 63 67 C 63 72, 59 74, 55 74 L 45 74 C 40 74, 37 71, 37 67 Z" fill="url(#redGradient)" />
+    <!-- Chemical Bubbles -->
+    <circle cx="47" cy="55" r="2" fill="#FFFFFF" opacity="0.9" />
+    <circle cx="53" cy="50" r="1.5" fill="#FFFFFF" opacity="0.8" />
+    <circle cx="50" cy="43" r="1" fill="#FFFFFF" opacity="0.9" />
+    <circle cx="50" cy="35" r="2.5" fill="url(#redGradient)" />
+  </g>
+
+  <!-- Typography Group -->
+  <!-- Brand Title: SAB -->
+  <text x="105" y="58" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="44" fill="#0B192C" letter-spacing="1">
+    SAB
+  </text>
+
+  <!-- Red Accent Line between SAB and CHEMICALS -->
+  <rect x="202" y="32" width="4" height="28" fill="#DC2626" rx="2" />
+
+  <!-- Brand Title: CHEMICALS -->
+  <text x="216" y="58" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="700" font-size="44" fill="#DC2626" letter-spacing="1.5">
+    CHEMICALS
+  </text>
+
+  <!-- Parent Company Subtitle Tagline -->
+  <text x="106" y="82" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="600" font-size="13" fill="#475569" letter-spacing="1.2">
+    SIDDIQUI &amp; BROTHERS CHEMICALS
+  </text>
+  
+  <!-- Quality Seal Badge Text -->
+  <text x="106" y="99" font-family="'Inter', sans-serif" font-weight="500" font-size="10" fill="#1E3A8A" letter-spacing="0.5">
+    JANITORIAL &amp; CLEANING PRODUCTS • EST. CORPORATE SUPPLIER
+  </text>
+</svg>
